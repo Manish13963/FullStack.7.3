@@ -1,2 +1,3 @@
-# FullStack.7.3
-Learn how to build a real-time chat application using WebSocket connections with the help of Socket.io in a Node.js backend and React frontend. This task helps you understand how to establish two-way communication between server and clients, manage connected users, and update the UI instantly as messages are exchanged.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f5e05d86-9a9d-4cd9-bd89-a0d135b4d6a5" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8bce24b0-7734-43bd-886b-8cde31ff39a1" />
+
